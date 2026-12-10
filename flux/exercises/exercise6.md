@@ -5,6 +5,8 @@ release_number: LLNL-WEB-822959
 author: Ryan Day, Lawrence Livermore National Laboratory
 ---
 
+NOTE: the Flux workflow examples have been deprecated and removed. Unfortunately, the links in this exercise no longer function.
+
 1. Clone the workflow examples from the [Flux github](https://github.com/flux-framework/flux-workflow-examples.git):
 ```
 $ git clone https://github.com/flux-framework/flux-workflow-examples.git
